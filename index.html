@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabezotas Contra el Cáncer</title>
+<meta name="description" content="Cabezotas Contra el Cáncer: nuestra historia, síguenos en Instagram, hazte socio y dona. El 100 % va a la Fundación Contigo contra el Cáncer de la Mujer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cálido y cercano, como el dibujo a mano del logo
+   IDEA: tarjeta solidaria de mesa de mercadillo: primero la historia, luego qué hacer
+   PICTURE: el logo de la cabezota con pañuelo verde + gran cifra del 100 %
+   COLOUR and TYPE: colores del logo (verde pañuelo, rosa mejillas, tinta negra) sobre blanco; Josefin Sans en mayúsculas espaciadas como el logo + Nunito Sans
+   LAYOUT: una columna móvil, texto arriba, botones grandes después */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#11201b);--card:light-dark(#ffffff,#182c25);--ink:light-dark(#1c1c1c,#eef6f2);
+  --soft:light-dark(#555555,#b9cbc3);--rosa:light-dark(#1f7a5e,#5cc9a3);--rosa-bg:light-dark(#e7f4ef,#21392f);--line:light-dark(#d8ebe3,#2b463b);
+  --mejilla:light-dark(#fbe6e5,#3a2a2a);--mejilla-ink:light-dark(#a8474a,#f2b8b7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 'Nunito Sans',system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{max-width:480px;margin:0 auto;padding:28px 18px 44px}
+h1,h2,.big,.sec{font-family:'Josefin Sans',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<style>
+header{text-align:center;padding:8px 0 22px}
+.logo{display:block;width:min(230px,62vw);height:auto;margin:0 auto;background:#fff;border-radius:50%;padding:6px}
+.tag{color:var(--rosa);font-weight:700;font-size:.95rem;margin-top:10px}
+</style>
+<header>
+  <img class="logo" src="logo-cabezotas.png" width="280" height="276" alt="Logo de Cabezotas Contra el Cáncer by Tamáriz: una cabeza sonriente con pañuelo verde">
+  <h1 class="sr">Cabezotas contra el cáncer</h1>
+  <div class="tag">#CabezotasContraElCáncer</div>
+</header>
+
+<style>
+.tami{margin:0 0 18px;text-align:center}
+.tami img{display:block;width:min(210px,60%);height:auto;margin:0 auto;border-radius:50%;border:4px solid #2b9976;box-shadow:0 6px 18px rgba(31,122,94,.18)}
+.tami figcaption{font-size:.9rem;color:var(--soft);margin-top:8px;font-style:italic}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:22px 20px;margin-bottom:16px}
+h2{font-weight:700;font-size:1.15rem;line-height:1.3;margin-bottom:10px;color:var(--rosa)}
+.card p{margin-bottom:10px}.card p:last-child{margin-bottom:0}
+.cien{display:flex;gap:14px;align-items:center;background:var(--mejilla);border-radius:14px;padding:14px;margin-top:14px}
+.cien .big{flex:none;white-space:nowrap;font-weight:700;font-size:2rem;color:var(--mejilla-ink);line-height:1;letter-spacing:0}
+.cien span{font-size:.95rem}
+</style>
+<section class="card" aria-labelledby="quien">
+  <figure class="tami">
+    <img src="tami-circ.webp" width="640" height="640" alt="Tamáriz Álvarez sonriendo">
+    <figcaption>Tamáriz Álvarez, creadora de Cabezotas</figcaption>
+  </figure>
+  <h2 id="quien">¿Qué es Cabezotas?</h2>
+  <p>Es una iniciativa solidaria que nació de la mano de <strong>Tamáriz Álvarez</strong> durante su lucha contra el cáncer de mama. Tuvo una idea: decorar esas cabezas de pelucas blancas, tristes y aburridas, y convertirlas en pequeñas obras de arte para subastarlas por una buena causa.</p>
+  <p>Hoy seguimos adelante un equipo de familiares y amigos, con su legado como motor.</p>
+  <h2 style="margin-top:18px">¿Qué hacemos?</h2>
+  <p>Recaudamos fondos para la investigación contra el cáncer con subastas de cabezotas, eventos y la venta de productos solidarios como pulseras y pañuelos pintados a mano. También acompañamos a pacientes y familias compartiendo su testimonio.</p>
+  <div class="cien">
+    <span class="big">100%</span>
+    <span>de lo recaudado se dona a la <strong>Fundación Contigo contra el Cáncer de la Mujer</strong>.</span>
+  </div>
+</section>
+
+<style>
+.botones{display:flex;flex-direction:column;gap:12px;margin:24px 0}
+.btn{display:flex;align-items:center;gap:14px;min-height:64px;padding:14px 16px;border-radius:16px;text-decoration:none;font-weight:700;font-size:1.04rem;color:var(--ink);background:var(--card);border:1.5px solid var(--line);transition:transform .15s,box-shadow .15s}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(31,122,94,.2);outline:none}
+.btn:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+.ico{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--rosa-bg);color:var(--rosa)}
+.ico svg{width:22px;height:22px}
+.txt{display:flex;flex-direction:column;flex:1}
+.txt small{font-weight:400;color:var(--soft);font-size:.86rem}
+.flecha{color:var(--rosa);font-size:1.2rem}
+.btn.main{background:#1f7a5e;border-color:#1f7a5e;color:#fff}
+.btn.main small{color:#e3f5ee}.btn.main .ico{background:rgba(255,255,255,.2);color:#fff}.btn.main .flecha{color:#fff}
+.btn.pronto{border-style:dashed;cursor:default}.btn.pronto:hover{transform:none;box-shadow:none}
+.chip{font-size:.75rem;font-weight:700;background:var(--mejilla);color:var(--mejilla-ink);padding:4px 9px;border-radius:99px;white-space:nowrap}
+.dona{display:block;cursor:pointer}.dona summary{display:flex;align-items:center;gap:14px;list-style:none}.dona summary::-webkit-details-marker{display:none}
+.dona[open] .flecha{transform:rotate(45deg)}.dona-body{margin-top:14px;font-weight:400;cursor:default}
+.dato-b{display:flex;flex-direction:column;background:var(--rosa-bg);border-radius:12px;padding:10px 12px;margin:8px 0}.dato-b span{font-size:.8rem;color:var(--soft)}.dato-b strong{font-size:1.02rem;word-break:break-word}
+#copiar{width:100%;min-height:48px;margin-top:6px;border:0;border-radius:12px;background:#1f7a5e;color:#fff;font:700 1rem 'Nunito Sans',system-ui,sans-serif;cursor:pointer}#copiar:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+.nota{font-size:.88rem;color:var(--soft);margin-top:10px}
+.sec{font-weight:700;font-size:1.15rem;margin-bottom:2px;color:var(--rosa);text-align:center}
+</style>
+<nav class="botones" aria-labelledby="sigue">
+  <h2 id="sigue" class="sec">Síguenos y súmate</h2>
+  <a class="btn main" href="https://www.instagram.com/cabezotascontraelcancer/" target="_blank" rel="noopener">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+    <span class="txt">Instagram<small>@cabezotascontraelcancer</small></span>
+    <span class="flecha" aria-hidden="true">→</span>
+  </a>
+  <a class="btn" href="https://www.cabezotascontraelcancer.com/" target="_blank" rel="noopener">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span>
+    <span class="txt">Nuestra web<small>cabezotascontraelcancer.com</small></span>
+    <span class="flecha" aria-hidden="true">→</span>
+  </a>
+  <a class="btn" href="https://www.cabezotascontraelcancer.com/socio" target="_blank" rel="noopener">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6.5 7-6.5s7 2.5 7 6.5"/><path d="M19 8v6M16 11h6"/></svg></span>
+    <span class="txt">Hazte socio<small>Deja tus datos para ayudar</small></span>
+    <span class="flecha" aria-hidden="true">→</span>
+  </a>
+  <details class="btn dona">
+    <summary>
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.3-9.4C1.5 8.3 3.6 4.5 7.3 4.5c2 0 3.5 1.1 4.7 2.7 1.2-1.6 2.7-2.7 4.7-2.7 3.7 0 5.8 3.8 4.6 7.1C19.5 16.4 12 21 12 21z"/></svg></span>
+      <span class="txt">Donar<small>Por transferencia bancaria</small></span>
+      <span class="flecha" aria-hidden="true">＋</span>
+    </summary>
+    <div class="dona-body">
+      <p>Haz tu donativo desde la app de tu banco:</p>
+      <div class="dato-b"><span>IBAN</span><strong id="iban">ES22 2080 1212 2230 4004 2157</strong></div>
+      <div class="dato-b"><span>Titular</span><strong>Asociación Cabezotas Contra el Cáncer</strong></div>
+      <div class="dato-b"><span>Concepto</span><strong>Donativo Cabezotas</strong></div>
+      <button type="button" id="copiar">Copiar IBAN</button>
+      <p class="nota">100% para la investigación de la Fundación Contigo. ¡Gracias!</p>
+    </div>
+  </details>
+</nav>
+
+<style>
+footer{text-align:center;color:var(--soft);font-size:.92rem;margin-top:8px}
+footer a{color:var(--rosa);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+</style>
+<footer>
+  <p>¿Hablamos? Escríbenos a<br><a href="mailto:cabezotascontraelcancer@gmail.com">cabezotascontraelcancer@gmail.com</a></p>
+  <p style="margin-top:8px">Gracias por ser cabezota con nosotros</p>
+</footer>
+
+</main>
+<script>{const b=document.getElementById('copiar');b.addEventListener('click',async()=>{const t=document.getElementById('iban').textContent.replace(/\s/g,'');try{await navigator.clipboard.writeText(t);b.textContent='¡IBAN copiado!'}catch(e){b.textContent='Mantén pulsado el IBAN para copiarlo'}setTimeout(()=>b.textContent='Copiar IBAN',2500)})}</script>
+</body>
+</html>
